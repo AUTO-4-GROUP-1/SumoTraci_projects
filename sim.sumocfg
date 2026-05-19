@@ -1,0 +1,8 @@
+﻿<configuration>
+  <input>
+    <net-file value="net.net.xml"/>
+    <route-files value="trips.trips.xml"/>
+	
+	<max-num-vehicles value= "200"/>
+  </input>
+</configuration>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-19T14:33:37.089237+00:00 by Eclipse SUMO netedit 1.26.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- VTypes -->
+    <vType id="emergency" vClass="emergency" guiShape="emergency"/>
+    <vType id="t_0"/>
+    <vType id="t_1"/>
+    <vType id="t_2"/>
+    <!-- Routes -->
+    <route id="r_0" edges="Node4-5-EB Node5-6-EB Node3-6-NB Node2-3-WB Node1-2-WB Node1-4-SB Node4-5-EB Node2-5-NB Node2-3-EB Node3-6-SB Node5-6-WB Node4-5-WB Node1-4-NB Node1-2-EB Node2-5-SB"/>
+    <route id="r_1" edges="Node1-2-EB Node2-5-SB Node5-6-EB Node3-6-NB Node2-3-WB Node1-2-WB Node1-4-SB Node4-5-EB Node2-5-NB Node1-2-WB Node1-4-SB Node4-5-EB"/>
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <trip id="emergency1" type="emergency" depart="0.00" from="Node1-2-EB" to="Node5-6-EB" via="Node2-5-SB"/>
+    <flow id="f_0" begin="0.00" number="2" perHour="36.00" departLane="0" departPos="0.00" departSpeed="2.00" color="red" from="Node4-5-EB" to="Node3-6-SB" via="Node2-5-NB Node2-3-EB"/>
+</routes>
