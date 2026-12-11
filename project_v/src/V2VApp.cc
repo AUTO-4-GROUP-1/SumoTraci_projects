@@ -268,9 +268,9 @@ double V2VApp::closingSpeed(const NeighbourEntry& nb) const
 
     // Velocity components (heading: 0=North, clockwise → standard XY)
     double myVx = mySpd * std::sin(myHdg * DEG2RAD);
-    double myVy = mySpd * std::cos(myHdg * DEG2RAD);
+    double myVy = -mySpd * std::cos(myHdg * DEG2RAD);
     double nbVx = nb.speed * std::sin(nb.heading * DEG2RAD);
-    double nbVy = nb.speed * std::cos(nb.heading * DEG2RAD);
+    double nbVy = -nb.speed * std::cos(nb.heading * DEG2RAD);
 
     // Closing speed = projection of relative velocity onto unit vector
     double closing = (myVx - nbVx) * ux + (myVy - nbVy) * uy;
