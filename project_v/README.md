@@ -6,7 +6,7 @@ Vehicle-to-vehicle Basic Safety Message (BSM) simulation on a KNUST road network
 
 - OMNeT++ 6.0.3
 - SUMO 1.27.0
-- Veins, installed at `omnetpp-6.0.3/veins`
+- Veins 5.3.1
 
 ## Contents
 
@@ -25,7 +25,6 @@ Vehicle-to-vehicle Basic Safety Message (BSM) simulation on a KNUST road network
    ~/omnetpp-6.0.3/veins/bin/veins_launchd -vv
    ```
 
-   Older Veins releases call this script `sumo-launchd.py`.
 4. Run `simulations/omnetpp.ini`, configuration `Default`.
 
 Results are written to `simulations/results/`.
