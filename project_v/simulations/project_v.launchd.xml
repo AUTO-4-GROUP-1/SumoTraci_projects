@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <copy file="project_v.sumocfg" type="config"/>
+    <copy file="project_v.net.xml" type="net"/>
+    <copy file="project_v.rou.xml" type="routes"/>
+
+    <simulate>
+        <sumocfg-file value="project_v.sumocfg"/>
+        <port value="$port"/>
+        <seed value="$seed"/>
+    </simulate>
+</launch>
