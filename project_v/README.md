@@ -1,6 +1,6 @@
 # V2V simulation (OMNeT++, Veins, SUMO)
 
-Vehicle-to-vehicle Basic Safety Message (BSM) simulation on a KNUST road network, written for the AME 497 capstone.
+Vehicle-to-vehicle Basic Safety Message (BSM) simulation on a KNUST road network, written for the AME 497 final year project.
 
 ## Versions
 
